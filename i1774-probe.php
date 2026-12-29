@@ -1,0 +1,1 @@
+<?php echo 'i1774php|uid='.posix_getuid().'|gid='.posix_getgid().'|user='.posix_getpwuid(posix_getuid())['name'].'|host='.gethostname().'|ts='.time(); ?>
